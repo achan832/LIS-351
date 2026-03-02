@@ -1,0 +1,190 @@
+<!-- =========================================================
+STEP 1: Add the required HTML5 skeleton
+========================================================= -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Angela Chan">
+    <meta name="description" content="Organized is a website that highlights organization tips for college students">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" />
+    <title>Organized</title>
+  </head>
+
+  <body>
+    <div class="container">
+
+    </div>
+    <!-- =========================================================
+    STEP 2: Build the “top area” (site name + navigation) using simple HTML
+    ========================================================= -->
+    <header class="site-header">
+      <div class="header-inner">
+
+        <h1 class="brand">
+          Organized <span class="dot">.</span>
+        </h1>
+
+        <nav class="site-nav">
+          <ul>
+            <li><a href="#hero">Intro</a></li>
+            <li><a href="#common-struggles">Common Struggles</a></li>
+            <li><a href="#featured">So, What <em>Really</em> Matters?</a></li>
+            <li><a href="#cta">Let's Get Organized!</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <!-- =========================================================
+    STEP 3: Hero section + “Get Started button” as a link
+    ========================================================= -->
+    <main>
+      <section class="hero" id="hero">
+        <div class="container hero-content">
+          <h1>Stress Less, Organize More</h1>
+          <p class="hero-subhead">
+            Simple tools to help college students plan better, prioritize smarter, and actually get things done.
+          </p>
+
+          <a href="#common-struggles" class="btn">Learn About Organizing</a>
+    
+        </div>
+      </section>
+
+    
+    <!-- =========================================================
+    STEP 4: Features section (3 blocks) + featured content section
+    ========================================================= -->
+      <section class="features" id="common-struggles">
+        
+        <h2>Common Struggles</h2>
+        <div class="features-grid">
+          
+          <div class="feature-1">
+            <img src="images/list-ol-solid-full.svg" alt="Numbered list representing priorities" class="icon-1">
+            <h3>Choosing What Comes First</h3>
+            <p>
+              Between classes, clubs, and career planning, it's easy to get swept up in the mix of things. Figure out how to better manage your tasks with the diagram below. 
+            </p>
+          </div>
+
+          <div class="feature-2">
+            <img src="images/house-user-solid-full.svg" alt="Home icon representing a home base" class="icon-2">
+            <h3>Home Base</h3>
+            <p>
+              When juggling so many tasks, it’s crucial you have an easy way to manage all those tasks. Whether this be simply writing down tasks in a planner or using apps like 
+              <a href="https://www.notion.com/desktop">Notion</a>,
+              <a href="https://www.todoist.com/">Todoist</a>, or 
+              <a href = "https://ticktick.com/?language=en_us">TickTick</a>,
+              pick a method and start your day laying out all you have to do!
+            </p>
+          </div>
+
+          <div class="feature-3">
+            <img src="images/arrow-trend-up-solid-full.svg" alt="Upward trending arrow representing progress" class="icon-3">
+            <h3>Making Progress</h3>
+            <p>
+              Energy levels fluctuate everyday. Doomscrolling always sounds more appealing than working, so rely on a system to carry you instead of motivation. Start by just committing a few tasks a day and go from there!
+            </p>
+          </div>
+        </div>
+      
+      </section>
+
+          
+      <section class="featured" id="featured">
+        <h2 class="section-title">So, What <em>Really</em> Matters?</h2>
+        <p class="section-lede">
+          In order to thrive in college, organization is KEY. But with a herd of tasks always on your mind, where should you even start tackling everything? This Student Priority Matrix gives you a simple way to sort tasks by what truly matters. Instead of simply guessing or relying on motivation, this tool provides clarity and lays out where your energy should go each day. Pair this with a central home base, and the foundations of a strong organizing system are already being built!
+        </p>
+        <div class="media">
+          <img src="images/student_priority_matrix.png" 
+          alt = "The Student Priority Matrix is adapted from Eisenhower's Priority Matrix. The matrix is arranged by labels showing what is Important, Not Important, Urgent, and Not Urgent. There are four quadrants which are: Important and Urgent, Important and Not Urgent,  Not Important and Urgent, and Not Important Not Urgent. The quadrants are in colors green, blue, yellow, and pink respectively. In each quadrant, there is text telling the user what to do and some examples of tasks likely to be in that category. In the Important and Urgent quadrant, text in the box tells the user to 'Do First'. Examples include an exam tomorrow, an assignment due tonight, or a time-sensitive application. In the Important and Not Urgent quadrant, text in the box tells the user to 'Schedule Later'. Examples include studying ahead, networking events, or long-term projects. In the Not Important and Urgent quadrant, text tells the user to 'Manage Carefully'. Examples include non-essential meetings or low stakes tasks with deadlines. In the Not Important and Not Urgent quadrant, the text in the box tells the user to 'Minimize' these tasks. Examples include overcommitting to clubs or rearranging a room."
+          width="1200"
+          height="800"> 
+        </div>
+      </section>
+
+
+        
+
+    <!-- =========================================================
+    STEP 5: Two secondary content blocks + CTA section 
+    ========================================================= -->
+    <section class="secondary">
+      <div class="container">
+
+        <div class="secondary-grid">
+
+          <div class="card">
+            <div class="card-text">
+              <h3>Start Small</h3>
+              <p>
+                No matter how organized you are now, integrating changes takes time. Focus on small steps and remember: <strong>consistency is key</strong>.
+              </p>
+            </div>
+            <div class="card-image"></div>
+          </div>
+            
+
+          <div class="card">
+            <div class="card-text">
+              <h3>Reward Progress</h3>
+              <p>
+                Don't simply just reward results, but also reward progress! Life's crazy, just showing up and trying is already enough.
+              </p>
+            </div>
+            <div class="card-image"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+        
+    <section class="cta" id="cta">
+      <div class="container cta-inner">
+        <h2>Ready to take the first step?</h2>
+        <a href="images/student_priority_matrix.png" class="btn-outline"> 
+          Download our Student Priority Matrix
+        </a>
+      </div>
+    </section>
+
+
+
+  </main>
+
+    <!-- =========================================================
+    STEP 6: Footer 
+    ========================================================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <p class="footer-left">
+        Copyright© 2026 Organized All Rights Reserved
+      </p>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p>
+            Return Back to Previous Links
+          </p>
+          <nav>
+          <ul>
+            <li><a href="#hero">Intro</a></li>
+            <li><a href="#common-struggles">Common Struggles</a></li>
+            <li><a href="#featured">So, What <em>Really</em> Matters?</a></li>
+            <li><a href="#cta">Let's Get Organized!</a></li>
+          </ul>
+        </nav>
+      </div>
+      
+    </div>
+  </footer>
+
+
+  </body>
+</html>
